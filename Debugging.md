@@ -15,7 +15,8 @@
 3. Save and Delete SANDBOX_0_0_0_.sbsB5 (otherwise our changes will not be updated)
 
 
-`    <MyObjectBuilder_EntityBase xsi:type="MyObjectBuilder_VoxelMap">
+```xml
+    <MyObjectBuilder_EntityBase xsi:type="MyObjectBuilder_VoxelMap">
       <SubtypeName />
       <EntityId>127282486861692308</EntityId>
       <PersistentFlags>CastShadows InScene</PersistentFlags>
@@ -38,4 +39,4 @@
       <BoulderItemId xsi:nil="true" />
       <CreatedByUser>true</CreatedByUser>
       <StorageName>Station27-Asteroid</StorageName>
-    </MyObjectBuilder_EntityBase>`
+    </MyObjectBuilder_EntityBase>```
