@@ -39,11 +39,11 @@
 ```
 
 2a. Make sure you have this file.
+
 ![image](https://github.com/CptArthur/Ares-at-War-part-1/assets/59366211/0316d263-e459-4be2-8a7c-0c5773da3e52)
 
 If not download it here 
-https://discord.com/channels/865530031823519763/1099094861988233278/1120355187224215674
-
+https://cdn.discordapp.com/attachments/1099094861988233278/1120355186850943056\Station27.vx2
 
 3. Save and Delete SANDBOX_0_0_0_.sbsB5 (otherwise our changes will not be updated)
 
