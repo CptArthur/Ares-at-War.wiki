@@ -11,10 +11,6 @@
 * You should see 2 folders, 1234567891011 is the offline profile, so open the other one and you will find your individual world save folders.`
 
 2.  Open SANDBOX_0_0_0_.sbs, and find Station27-Asteroid MyObjectBuilder_EntityBase. Update the postion to this `<Position x="1073109.06" y="-34.97" z="-11476.01" />`
-
-3. Save and Delete SANDBOX_0_0_0_.sbsB5 (otherwise our changes will not be updated)
-
-
 ```xml
     <MyObjectBuilder_EntityBase xsi:type="MyObjectBuilder_VoxelMap">
       <SubtypeName />
@@ -40,3 +36,8 @@
       <CreatedByUser>true</CreatedByUser>
       <StorageName>Station27-Asteroid</StorageName>
     </MyObjectBuilder_EntityBase>```
+
+
+
+3. Save and Delete SANDBOX_0_0_0_.sbsB5 (otherwise our changes will not be updated)
+
