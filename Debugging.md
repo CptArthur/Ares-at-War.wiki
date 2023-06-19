@@ -6,6 +6,7 @@
 
 ### Help my station 27 asteroid is missing or not in the right place
 1. Goto the right save file.
+
 `SE stores the save files in a profile folder within AppData:`
 
 `Open the Run dialog (Windows key + R)`
