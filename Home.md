@@ -1,4 +1,4 @@
-Welcome to the Ares-at-War-part-1 wiki!
+Welcome to the Ares-at-War wiki!
 
 
-# Lore
+https://github.com/CptArthur/Ares-at-War-part-1/wiki/_new
