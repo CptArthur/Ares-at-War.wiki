@@ -1,7 +1,13 @@
-# Ares at War setup & Config
+# Ares at War Setup & Config
   * [**Understanding the Mods**]()
     * [Additional MES-NPC mods]()
     * [Industrial Overhaul]()
   * [**Dedicated Server**]()
     * [Things to know]()
     * [Setup Guide]()
+
+
+# Ares at War Systems
+  * [**Story Events / Progression / Campaign**]()
+  * [**Reputation / Joining Factions**]()
+  * [**Strength / Production / Aggression**]()
