@@ -1,12 +1,12 @@
 [**FAQ**]()
 # Ares at War Setup & Config
-  * Understanding the Mods
-    * [Additional MES-NPC mods]()
-    * [Industrial Overhaul]()
-    * [Real Orbits]()
-  * Dedicated Server
-    * [Things to know]()
-    * [Setup Guide]()
+Understanding the Mods
+  * [Additional MES-NPC mods]()
+  * [Industrial Overhaul]()
+  * [Real Orbits]()
+Dedicated Server
+  * [Things to know]()
+  * [Setup Guide]()
 
 # Ares at War Systems
   * [**Story Events, Progression, Campaign**]()
