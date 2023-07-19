@@ -1,4 +1,7 @@
-
-
-# Mod Repositories 
-  * [Imber Corporation](https://github.com/MeridiusIX/Imber-Corporation)  
+# Ares at War setup & Config
+  * [**Understanding the Mods**]()
+    * [Additional MES-NPC mods]()
+    * [Industrial Overhaul]()
+  * [**Dedicated Server**]()
+    * [Things to know]()
+    * [Setup Guide]()
