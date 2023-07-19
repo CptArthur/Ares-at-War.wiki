@@ -8,6 +8,8 @@
 
 
 # Ares at War Systems
-  * [**Story Events / Progression / Campaign**]()
-  * [**Reputation / Joining Factions**]()
-  * [**Strength / Production / Aggression**]()
+  * [**Story Events, Progression, Campaign**]()
+  * [**Reputation**]()
+  * [**Strength System**]()
+  * [**Economy**]()
+  * [**Colony Ownership**]()
