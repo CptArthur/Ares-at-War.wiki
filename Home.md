@@ -1,12 +1,5 @@
 Welcome to the Ares-at-War wiki!
 
-# Ares at War setup
-
-## Understanding the Mods
-### Additional NPC mods
-text
-### Industrial Overhaul
-text
 
 ## Multiplayer
 ### Running Ares at War on DS.
