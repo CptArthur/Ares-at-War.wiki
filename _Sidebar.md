@@ -6,10 +6,12 @@
     * [Things to know]()
     * [Setup Guide]()
 
-
 # Ares at War Systems
   * [**Story Events, Progression, Campaign**]()
   * [**Reputation**]()
   * [**Strength System**]()
   * [**Economy**]()
   * [**Colony Ownership**]()
+
+# Ares at War Debugging
+  * [**Overview**]()
