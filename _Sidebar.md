@@ -1,6 +1,5 @@
-[**FAQ**]()
-# Ares at War Setup & Config
 
+## Ares at War Setup & Config
   * Understanding the Mods
     * [Additional MES-NPC mods]()
     * [Industrial Overhaul]()
@@ -9,12 +8,12 @@
     * [Things to know](https://github.com/CptArthur/Ares-at-War/wiki/DS%E2%80%90ThingstoKnow)
     * [Setup Guide]()
 
-# Ares at War Systems
+## Ares at War Systems
   * [**Story Events, Progression, Campaign**]()
   * [**Reputation**]()
   * [**Strength System**]()
   * [**Economy**]()
   * [**Colony Ownership**]()
 
-# Ares at War Debugging
+## Ares at War Debugging
   * [**Overview**](https://github.com/CptArthur/Ares-at-War/wiki/Debugging-overview)
